@@ -1,0 +1,13 @@
+fastapi>=0.115
+uvicorn[standard]
+python-dotenv
+openai>=1.0
+sse-starlette
+langchain
+langgraph
+pypdf
+pdfplumber
+reportlab
+pytesseract
+pdf2image
+pandas
